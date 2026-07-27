@@ -3,34 +3,56 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+body {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    sans-serif;
+  background-color: black;
+  color: azure;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
 main {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  background-color: black;
   width: 100%;
-  height: 100vh;
+  flex: 1; /* Garante que o conteúdo ocupe o espaço restante do footer */
 }
+
 section {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
 }
+
 h1 {
   color: azure;
   padding: 10px;
 }
+
 .message {
   color: chartreuse;
   font-weight: bold;
   font-size: 30px;
   padding: 10px;
 }
+
 .btnContador {
   background-color: rgb(9, 13, 231);
-  color: rgb(8, 5, 2);
+  color: rgb(250, 248, 247);
 }
 
 .btnClear {
@@ -41,7 +63,7 @@ h1 {
 .btnContador,
 .btnClear {
   padding: 10px;
-  margin: 3px;
+  margin: 5px;
   width: 90%;
   cursor: pointer;
   font-weight: 500;
@@ -52,11 +74,52 @@ h1 {
 
 .btnContador:hover {
   background-color: rgb(6, 38, 107);
-  color: rgb(8, 5, 2);
-  transform: scale(1.1);
+  transform: scale(1.05);
 }
+
 .btnClear:hover {
-  background-color: rgb(54, 1, 4);
-  color: rgb(236, 184, 195);
-  transform: scale(1.1);
+  background-color: rgb(114, 2, 8);
+  transform: scale(1.05);
+}
+
+/* --- Estilização do Rodapé Profissional --- */
+.main-footer {
+  width: 100%;
+  background-color: #111;
+  padding: 15px 20px;
+  text-align: center;
+  border-top: 1px solid #222;
+  font-size: 14px;
+}
+
+.main-footer p {
+  color: #888;
+  margin-bottom: 8px;
+}
+
+.main-footer a {
+  color: chartreuse;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.main-footer a:hover {
+  text-decoration: underline;
+  color: azure;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: #aaa;
+  font-weight: 500;
+}
+
+.footer-links a:hover {
+  color: rgb(9, 13, 231);
 }
